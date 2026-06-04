@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files from this project
+_*.py
+_*.js
+_dom*.html
+_shot*.png
+_r.html

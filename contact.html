@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us · Arvensis Solusi Indonesia</title>
+  <meta name="description" content="Hubungi Arvensis Solusi Indonesia untuk konsultasi produk medis, penawaran harga, dan informasi ketersediaan. Tim kami siap membantu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html"><img class="brand__logo" src="Logo-Arvensis-03.png" alt="Arvensis Solusi Indonesia" /></a>
+      <nav class="nav__menu" id="navMenu" aria-label="Navigasi utama">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About Us</a>
+        <div class="nav__item nav__item--dropdown" id="navProducts"><a class="nav__link" href="products.html">Products<svg class="nav__dd-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></a><div class="nav__mega" id="navMega"></div></div>
+        <a class="nav__link" href="contact.html">Contact</a>
+        <a class="btn btn--mint nav__cta" href="contact.html">Hubungi Kami</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <span class="hero__grid-bg"></span>
+    <span class="hero__blob hero__blob--1"></span>
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Home</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Contact Us</span>
+      </nav>
+      <h1>Mari Terhubung dengan Kami</h1>
+      <p>Punya pertanyaan tentang produk atau butuh penawaran? Tim kami siap membantu Anda menemukan solusi yang tepat.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <div class="ci-card">
+            <span class="ci-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><h4>Alamat</h4><p>Jl. Tebet Barat Dalam Raya No. 31, Tebet Barat, Kec. Tebet, Jakarta Selatan 12810</p></div>
+          </div>
+          <div class="ci-card">
+            <span class="ci-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><h4>Telepon</h4><a href="tel:+622121383852">+62 21 2138 3852</a></div>
+          </div>
+          <div class="ci-card">
+            <span class="ci-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></span>
+            <div><h4>Email</h4><a href="mailto:info@arvensis.co.id">info@arvensis.co.id</a></div>
+          </div>
+          <div class="ci-card">
+            <span class="ci-card__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+            <div><h4>Jam Operasional</h4><p>Senin – Jumat, 08.00 – 17.00 WIB</p></div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form reveal" data-delay="1">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Nama Lengkap <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Nama Anda" />
+                <span class="error-msg">Mohon isi nama (min. 2 karakter).</span>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="email@perusahaan.com" />
+                <span class="error-msg">Mohon isi email yang valid.</span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Telepon</label>
+                <input type="tel" id="phone" name="phone" placeholder="+62…" />
+                <span class="error-msg">Format telepon tidak valid.</span>
+              </div>
+              <div class="field">
+                <label for="subject">Subjek <span class="req">*</span></label>
+                <select id="subject" name="subject">
+                  <option value="">Pilih subjek</option>
+                  <option>Permintaan Penawaran</option>
+                  <option>Informasi Produk</option>
+                  <option>Kerja Sama / Kemitraan</option>
+                  <option>Lainnya</option>
+                </select>
+                <span class="error-msg">Mohon pilih subjek.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Pesan <span class="req">*</span></label>
+              <textarea id="message" name="message" placeholder="Tuliskan kebutuhan atau pertanyaan Anda…"></textarea>
+              <span class="error-msg">Mohon isi pesan (min. 10 karakter).</span>
+            </div>
+            <button type="submit" class="btn btn--mint btn--block">Kirim Pesan
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-note">Kami akan merespons dalam 1×24 jam pada hari kerja.</p>
+          </form>
+
+          <!-- Success state -->
+          <div class="form-success" id="formSuccess" role="status">
+            <div class="form-success__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h3>Pesan Terkirim!</h3>
+            <p>Terima kasih telah menghubungi Arvensis Solusi Indonesia. Tim kami akan segera membalas pesan Anda.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-wrap reveal">
+        <iframe
+          title="Lokasi Arvensis Solusi Indonesia"
+          src="https://www.google.com/maps?q=Jl.%20Tebet%20Barat%20Dalam%20Raya%20No.31%20Jakarta%20Selatan%2012810&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <span class="footer__grid-bg"></span>
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html"><img class="brand__logo" src="Logo-Arvensis-03.png" alt="Arvensis Solusi Indonesia" /></a>
+          <p class="footer__about">Distributor alat kesehatan menyeluruh — diagnostic imaging, ventilator, anestesi, monitoring, hemodialisis, dan medical consumables. Tersertifikasi ISO 13485:2016.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 8h5v16H0V8zm7.5 0h4.78v2.2h.07c.67-1.2 2.3-2.46 4.73-2.46C22.4 7.74 24 10.06 24 14.3V24h-5v-8.6c0-2.05-.04-4.7-2.86-4.7-2.86 0-3.3 2.24-3.3 4.55V24h-5V8z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Perusahaan</h4>
+          <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <h4>Produk</h4>
+          <ul>
+            <li><a href="products.html?category=medical-consumables">Medical Consumables</a></li>
+            <li><a href="products.html?category=hemodialysis-machine">Hemodialysis Machine</a></li>
+            <li><a href="products.html?category=surgical">Surgical Instrument</a></li>
+            <li><a href="products.html?category=ultrasound">Diagnostic Ultrasound</a></li>
+            <li><a href="products.html?category=ventilator">Medical Ventilator</a></li>
+            <li><a href="products.html">Lihat Semua Produk</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Kontak</h4>
+          <ul class="footer__contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Jl. Tebet Barat Dalam Raya No. 31, Tebet, Jakarta Selatan 12810</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +62 21 2138 3852</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg> info@arvensis.co.id</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> Arvensis Solusi Indonesia. All rights reserved.</span>
+        <span>Precision. Safety. Performance.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/icons.js?v=9"></script>
+  <script src="js/products.js?v=9"></script>
+  <script src="js/main.js?v=9"></script>
+</body>
+</html>
