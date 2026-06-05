@@ -40,7 +40,7 @@
       counts[c.id] = PRODUCTS.filter((p) => p.category === c.id).length;
     });
 
-    const items = [{ id: "all", name: "Semua Produk" }, ...CATEGORIES];
+    const items = [{ id: "all", name: "All Products" }, ...CATEGORIES];
     filterList.innerHTML = items
       .map(
         (c) => `
@@ -93,7 +93,7 @@
           <h3>${p.title}</h3>
           <p>${p.short}</p>
           <a class="p-card__link" href="product-detail.html?id=${p.id}">
-            Lihat Detail ${(window.ICONS && ICONS.arrowRight) || ""}
+            View Details ${(window.ICONS && ICONS.arrowRight) || ""}
           </a>
         </div>
       </article>`;
@@ -104,9 +104,9 @@
     return `
       <div class="empty-state">
         <div class="empty-state__ic">${(window.ICONS && ICONS.search) || ""}</div>
-        <h3>Produk tidak ditemukan</h3>
-        <p>Coba ubah kata kunci atau pilih kategori lain.</p>
-        <button class="btn btn--ghost" id="resetFilters">Reset Filter</button>
+        <h3>Product not found</h3>
+        <p>Try changing your keyword or selecting another category.</p>
+        <button class="btn btn--ghost" id="resetFilters">Reset Filters</button>
       </div>`;
   }
 
@@ -120,7 +120,7 @@
 
     let html = `<button data-page="prev" ${
       state.page === 1 ? "disabled" : ""
-    } aria-label="Sebelumnya">${(window.ICONS && ICONS.chevronLeft) || "‹"}</button>`;
+    } aria-label="Previous">${(window.ICONS && ICONS.chevronLeft) || "‹"}</button>`;
 
     for (let i = 1; i <= pages; i++) {
       html += `<button data-page="${i}" class="${
@@ -130,7 +130,7 @@
 
     html += `<button data-page="next" ${
       state.page === pages ? "disabled" : ""
-    } aria-label="Berikutnya">${(window.ICONS && ICONS.chevronRight) || "›"}</button>`;
+    } aria-label="Next">${(window.ICONS && ICONS.chevronRight) || "›"}</button>`;
 
     paginationEl.innerHTML = html;
 
@@ -178,8 +178,8 @@
     // count label
     countEl.innerHTML =
       total === 0
-        ? "Tidak ada produk"
-        : `Menampilkan <strong>${total}</strong> produk`;
+        ? "No products"
+        : `Showing <strong>${total}</strong> products`;
 
     if (total === 0) {
       grid.innerHTML = emptyHTML();

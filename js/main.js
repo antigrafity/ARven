@@ -69,7 +69,7 @@
            href="products.html?category=${c.id}"
            data-cat="${c.id}">
           <span class="ic">${icon(c.id)}</span>
-          <span class="label">${c.name}<br><small style="font-weight:500;opacity:.7;font-size:.74rem;">${items.length} produk</small></span>
+          <span class="label">${c.name}<br><small style="font-weight:500;opacity:.7;font-size:.74rem;">${items.length} products</small></span>
           <span class="chev">${chev}</span>
         </a>`
       )
@@ -87,9 +87,9 @@
             </a>`
             )
             .join("")}
-          <a class="nav__mega-all" href="products.html?category=${c.id}">
-            Lihat semua ${c.name} ${arrow}
-          </a>
+          ${items.length > 1 ? `<a class="nav__mega-all" href="products.html?category=${c.id}">
+            View all ${c.name} ${arrow}
+          </a>` : ""}
         </div>`
       )
       .join("");
@@ -235,8 +235,8 @@
   const certImgWrap   = document.getElementById("certModalImgWrap");
 
   const certSrc = {
-    iso:   { src: "assets/ISO.png",              title: "Sertifikat ISO 13485:2016" },
-    cdakb: { src: "assets/CDAKB SERTIFIED.png",  title: "Sertifikat CDAKB" },
+    iso:   { src: "assets/ISO.png",              title: "ISO 13485:2016 Certificate" },
+    cdakb: { src: "assets/CDAKB SERTIFIED.png",  title: "CDAKB Certificate" },
   };
 
   if (certModal) {

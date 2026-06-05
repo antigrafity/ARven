@@ -19,9 +19,9 @@
     root.innerHTML = `
       <div class="empty-state" style="max-width:560px;margin-inline:auto;">
         <div class="empty-state__ic">${ICONS.search}</div>
-        <h3>Produk tidak ditemukan</h3>
-        <p>Produk yang Anda cari mungkin sudah dipindahkan atau tidak tersedia.</p>
-        <a class="btn btn--mint" href="products.html">Kembali ke Katalog</a>
+        <h3>Product not found</h3>
+        <p>The product you are looking for may have been moved or is no longer available.</p>
+        <a class="btn btn--mint" href="products.html">Back to Catalog</a>
       </div>`;
     return;
   }
@@ -66,7 +66,7 @@
   const images = getProductImages(product);
 
   root.innerHTML = `
-    <a class="detail-back reveal" href="products.html">${ICONS.arrowLeft} Kembali ke Katalog</a>
+    <a class="detail-back reveal" href="products.html">${ICONS.arrowLeft} Back to Catalog</a>
 
     <!-- Benefit-driven hero -->
     <div class="pd-hero">
@@ -76,7 +76,7 @@
         <p class="pd-hero__tagline">${product.short}</p>
         <div class="pd-hero__actions">
           <a class="btn btn--mint" href="contact.html">Request Quote ${ICONS.arrowRight}</a>
-          <a class="btn btn--ghost" href="#spesifikasi">Lihat Spesifikasi</a>
+          <a class="btn btn--ghost" href="#spesifikasi">View Specifications</a>
         </div>
       </div>
       <div class="pd-hero__media reveal" data-delay="1" id="pdHeroMedia">
@@ -88,7 +88,7 @@
     <div class="pd-section reveal">
       <div class="pd-section__head">
         <span class="eyebrow">Overview</span>
-        <h2>Tentang produk</h2>
+        <h2>About this product</h2>
       </div>
       <div class="pd-overview">
         <p>${product.description}</p>
@@ -99,7 +99,7 @@
     <div class="pd-section reveal">
       <div class="pd-section__head">
         <span class="eyebrow">Key Features</span>
-        <h2>Sorotan utama</h2>
+        <h2>Key Highlights</h2>
       </div>
       <div class="kf-grid">${featuresHTML}</div>
     </div>
@@ -107,7 +107,7 @@
     <!-- Full specifications (full width, below Key Features) -->
     <div class="pd-section reveal" id="spesifikasi">
       <div class="detail__specs">
-        <h4>Spesifikasi Lengkap</h4>
+        <h4>Full Specifications</h4>
         <ul>${specsHTML}</ul>
       </div>
     </div>
@@ -116,11 +116,11 @@
     <div class="pd-section reveal">
       <div class="detail__cta">
         <span class="hero__grid-bg"></span>
-        <h3>Tertarik dengan produk ini?</h3>
-        <p>Hubungi tim kami untuk informasi ketersediaan, dokumentasi, dan penawaran harga.</p>
+        <h3>Interested in this product?</h3>
+        <p>Contact our team for availability, documentation, and pricing.</p>
         <div class="detail__cta-actions">
           <a class="btn btn--mint" href="contact.html">Request Quote ${ICONS.arrowRight}</a>
-          <a class="btn btn--light" href="products.html">Lihat Produk Lain</a>
+          <a class="btn btn--light" href="products.html">View Other Products</a>
         </div>
       </div>
     </div>`;
@@ -148,7 +148,7 @@
           <div class="p-card__body">
             <h3>${p.title}</h3>
             <p>${p.short}</p>
-            <a class="p-card__link" href="product-detail.html?id=${p.id}">Lihat Detail ${ICONS.arrowRight}</a>
+            <a class="p-card__link" href="product-detail.html?id=${p.id}">View Details ${ICONS.arrowRight}</a>
           </div>
         </article>`
       )
@@ -175,7 +175,7 @@
       slide.className = "pd-gallery__slide";
       const img = document.createElement("img");
       img.src = src;
-      img.alt = `${product.title} — foto ${i + 1}`;
+      img.alt = `${product.title} — photo ${i + 1}`;
       if (i > 0) img.loading = "lazy";
       slide.appendChild(img);
       track.appendChild(slide);
@@ -183,12 +183,12 @@
 
     const prev = document.createElement("button");
     prev.className = "pd-gallery__nav pd-gallery__nav--prev";
-    prev.setAttribute("aria-label", "Sebelumnya");
+    prev.setAttribute("aria-label", "Previous");
     prev.innerHTML = ICONS.chevronLeft;
 
     const next = document.createElement("button");
     next.className = "pd-gallery__nav pd-gallery__nav--next";
-    next.setAttribute("aria-label", "Berikutnya");
+    next.setAttribute("aria-label", "Next");
     next.innerHTML = ICONS.chevronRight;
 
     const dotsWrap = document.createElement("div");
@@ -202,7 +202,7 @@
     images.forEach((src, i) => {
       const dot = document.createElement("button");
       dot.className = "pd-gallery__dot" + (i === 0 ? " active" : "");
-      dot.setAttribute("aria-label", `Foto ${i + 1}`);
+      dot.setAttribute("aria-label", `Photo ${i + 1}`);
       dot.addEventListener("click", () => goTo(i));
       dotsWrap.appendChild(dot);
       dots.push(dot);

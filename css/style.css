@@ -119,11 +119,9 @@ p {
 /* Exceptions: keep center/left where layout demands it */
 .cta-banner p,
 .hero__lead,
-.xhero__lead,
 .xhero__meta-coord,
 .xhero__meta-tag,
 .xhero__stat .lab,
-.statement__lead,
 .bento__cell--dark .bento__cap,
 .trust__item,
 .footer__about,
@@ -135,9 +133,14 @@ p {
 .form-success p,
 .p-card__body p,
 .pd-hero__tagline,
-.proj__list li {
+.proj__list li,
+.section-head--center p {
   text-align: left;
   hyphens: none;
+}
+
+.section-head--center p {
+  text-align: center;
 }
 
 /* ---------- 3. Layout Helpers ---------- */
@@ -2796,8 +2799,9 @@ p {
   color: #fff;
   letter-spacing: -0.035em;
   line-height: 0.98;
-  font-size: clamp(2.2rem, 7vw, 5.5rem);
+  font-size: clamp(1.9rem, 5.5vw, 4.2rem);
   margin-block: clamp(28px, 5vw, 60px) 0;
+  text-align: center;
 }
 
 .xhero__title .line {
@@ -2825,6 +2829,9 @@ p {
   font-size: clamp(1rem, 1.4vw, 1.18rem);
   max-width: 520px;
   justify-self: start;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .xhero__actions {
@@ -3984,41 +3991,28 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(18px, 2.5vw, 30px) clamp(14px, 2vw, 24px);
+  padding: clamp(14px, 2vw, 24px) clamp(10px, 1.5vw, 20px);
   position: relative;
-
-  /* hairline dividers */
-  border-right: 1px solid #f0f3f7;
-  border-bottom: 1px solid #f0f3f7;
-}
-
-/* remove right border on last column, bottom on last row */
-.customer-logo:nth-child(8n) {
-  border-right: none;
+  background: transparent;
+  border: none;
+  box-shadow: none;
 }
 
 /* ---- The image itself ---- */
 .customer-logo img {
-  /* visual normalization: all logos same perceived size */
   display: block;
   width: 100%;
   max-width: 96px;
   height: 52px;
   object-fit: contain;
   object-position: center;
-
-  /* float: no background/card, blend out white bg of logos */
   mix-blend-mode: multiply;
-
   filter: none;
-  transition:
-    transform 0.45s var(--ease),
-    opacity 0.45s var(--ease);
 }
 
 .customer-logo:hover img {
   filter: none;
-  transform: scale(1.12);
+  transform: none;
 }
 
 /* Placeholder text fallback */
@@ -4096,14 +4090,12 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: clamp(20px, 3vw, 36px) clamp(16px, 2.5vw, 28px);
-  border-right: 1px solid #f0f3f7;
-  border-bottom: 1px solid #f0f3f7;
+  padding: clamp(14px, 2vw, 24px) clamp(10px, 1.5vw, 20px);
   background: transparent;
+  border: none;
   border-radius: 0;
   box-shadow: none;
-  min-height: 110px;
-  transition: background 0.35s var(--ease);
+  min-height: 90px;
 }
 
 .partner--logo:nth-child(4n) {
@@ -4111,7 +4103,7 @@ p {
 }
 
 .partner--logo:hover {
-  background: #fafbfc;
+  background: transparent;
   transform: none;
   box-shadow: none;
 }
@@ -4125,12 +4117,11 @@ p {
   object-position: center;
   mix-blend-mode: multiply;
   filter: none;
-  transition: transform 0.4s var(--ease);
 }
 
 .partner--logo:hover img {
   filter: none;
-  transform: scale(1.1);
+  transform: none;
 }
 
 @media (max-width: 640px) {

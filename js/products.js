@@ -26,12 +26,12 @@ const PRODUCTS = [
     short:
       "Diagnostic Ultrasound System — Outstanding Imaging Performance.",
     description:
-      "Acclarix AX3 adalah Diagnostic Ultrasound System yang dirancang untuk Outstanding Imaging Performance. Dengan monitor medis LCD 15.6\", bodi magnesium alloy 4.5kg yang dapat dibuka hingga 180°, dan layar sentuh 10.1\", AX3 menghadirkan rangkaian teknik pencitraan tingkat lanjut untuk diagnosis yang cepat, presisi, dan percaya diri.",
+      "Acclarix AX3 is a Diagnostic Ultrasound System designed for Outstanding Imaging Performance. Featuring a 15.6\" LCD medical monitor, a 4.5kg magnesium alloy body that opens up to 180°, and a 10.1\" touch screen, the AX3 delivers a suite of advanced imaging techniques for fast, precise, and confident diagnosis.",
     specs: [
-      "Monitor: 15.6\" LCD Medical Monitor",
-      "Bodi: 4.5kg Magnesium Alloy, 180-degree open angle",
-      "Layar Sentuh: 10.1\" Touch Screen",
-      "Penyimpanan: 120G SSD Hard Disk (Up to 1TB)",
+      "Display: 15.6\" LCD Medical Monitor",
+      "Body: 4.5kg Magnesium Alloy, 180-degree open angle",
+      "Touch Screen: 10.1\" Touch Screen",
+      "Storage: 120G SSD Hard Disk (Up to 1TB)",
       "Transducer: Dual transducer ports available",
       "Boot Up: Fast Boot up within 30 seconds",
       "TAI - Tissue Adaptive Imaging",
@@ -62,15 +62,15 @@ const PRODUCTS = [
     short:
       "Point-of-Care Ultrasound in a Whole New Light.",
     description:
-      "Acclarix AX9 menghadirkan point-of-care ultrasound dalam wujud ringan dan tangguh. Dengan monitor LED resolusi tinggi 1920×1080, prosesor Intel Core i7, 128 physical channel, dan baterai 13600mAh (~2 jam pemakaian), AX9 ideal untuk pencitraan mobile di berbagai lingkungan klinis.",
+      "Acclarix AX9 delivers point-of-care ultrasound in a lightweight and rugged form. With a high-resolution 1920×1080 LED monitor, Intel Core i7 processor, 128 physical channels, and a 13600mAh battery (~2 hours of use), the AX9 is ideal for mobile imaging in various clinical environments.",
     specs: [
-      "Monitor: 15.6\" High Resolution (1920×1080) LED",
-      "Bobot: 4.8kg Light Weight",
-      "Layar Sentuh: 12.3\" Touch Screen",
-      "Panel kontrol Splash-Resistant",
+      "Display: 15.6\" High Resolution (1920×1080) LED",
+      "Weight: 4.8kg Light Weight",
+      "Touch Screen: 12.3\" Touch Screen",
+      "Splash-Resistant control panel",
       "128 Physical Channel, Intel Core i7",
-      "Penyimpanan: 512G SSD Hard Disk (Up to 1TB)",
-      "Baterai: 13600mAh (~2 jam pemakaian)",
+      "Storage: 512G SSD Hard Disk (Up to 1TB)",
+      "Battery: 13600mAh (~2 hours of use)",
       "Boot Up: Fast Boot up within 35 seconds",
       "Synsight (Synthetic Focused Sonography)",
       "TAI - Tissue Adaptive Imaging",
@@ -93,12 +93,12 @@ const PRODUCTS = [
     short:
       "Diagnostic Ultrasound System — Outstanding Imaging Performance.",
     description:
-      "Acclarix LX3 adalah Diagnostic Ultrasound System yang dirancang untuk Outstanding Imaging Performance. Dengan monitor medis LCD 15.6\", bodi magnesium alloy 4.5kg yang dapat dibuka hingga 180°, dan layar sentuh 10.1\", LX3 menghadirkan rangkaian teknik pencitraan tingkat lanjut untuk diagnosis yang cepat, presisi, dan percaya diri.",
+      "Acclarix LX3 is a Diagnostic Ultrasound System designed for Outstanding Imaging Performance. Featuring a 15.6\" LCD medical monitor, a 4.5kg magnesium alloy body that opens up to 180°, and a 10.1\" touch screen, the LX3 delivers a suite of advanced imaging techniques for fast, precise, and confident diagnosis.",
     specs: [
-      "Monitor: 15.6\" LCD Medical Monitor",
-      "Bodi: 4.5kg Magnesium Alloy, 180-degree open angle",
-      "Layar Sentuh: 10.1\" Touch Screen",
-      "Penyimpanan: 120G SSD Hard Disk (Up to 1TB)",
+      "Display: 15.6\" LCD Medical Monitor",
+      "Body: 4.5kg Magnesium Alloy, 180-degree open angle",
+      "Touch Screen: 10.1\" Touch Screen",
+      "Storage: 120G SSD Hard Disk (Up to 1TB)",
       "Transducer: Dual transducer ports available",
       "Boot Up: Fast Boot up within 30 seconds",
       "TAI - Tissue Adaptive Imaging",
@@ -129,14 +129,14 @@ const PRODUCTS = [
     short:
       "Premium Color Doppler Ultrasound — Empowering Precise Diagnosis.",
     description:
-      "Acclarix LX9 adalah premium color Doppler ultrasound system untuk diagnosis presisi. Ditenagai GPU dan 128 physical channel dengan monitor 21.5\" beresolusi tinggi, 5 transducer socket, gel warmer, dan kontrol fleksibel, LX9 mendukung teknik pencitraan tingkat lanjut seperti Panorama Imaging dan Needle Enhancement Visualization.",
+      "Acclarix LX9 is a premium color Doppler ultrasound system for precise diagnosis. Powered by GPU and 128 physical channels with a 21.5\" high-resolution monitor, 5 transducer sockets, gel warmer, and flexible controls, the LX9 supports advanced imaging techniques such as Panorama Imaging and Needle Enhancement Visualization.",
     specs: [
       "128 Physical Channel, GPU",
-      "Monitor: 21.5\" High Resolution LCD",
+      "Display: 21.5\" High Resolution LCD",
       "5 transducer sockets",
-      "Panel kontrol fleksibel (L/R & U/D adjustment)",
+      "Flexible control panel (L/R & U/D adjustment)",
       "Gel Warmer, Backlit keyboard",
-      "Penyimpanan: 1TB SSD Hard Disk",
+      "Storage: 1TB SSD Hard Disk",
       "TAI - Tissue Adaptive Imaging, Adaptive Doppler Imaging",
       "Frequency & Adaptive Spatial Compounding Imaging",
       "Harmonic Imaging, eSRI - Adaptive Speckle Reduction Imaging",
@@ -158,15 +158,15 @@ const PRODUCTS = [
     category: "ventilator",
     image: "assets/ISUventilatorCriusV3.png",
     short:
-      "ICU ventilator berbasis turbin dengan layar sentuh 15.6\" untuk dewasa, pediatrik & neonatus.",
+      "Turbine-based ICU ventilator with 15.6\" touch screen for adult, pediatric & neonatal patients.",
     description:
-      "Crius V3 adalah ICU ventilator dengan teknologi ventilasi berbasis turbin yang andal dan efisien. Antarmuka layar sentuh TFT 15.6\" memudahkan pengaturan parameter untuk perawatan pasien dewasa, pediatrik, maupun neonatus.",
+      "Crius V3 is an ICU ventilator featuring reliable and efficient turbine-based ventilation technology. The 15.6\" TFT touch screen interface simplifies parameter configuration for adult, pediatric, and neonatal patient care.",
     specs: [
-      "Layar: 15.6\" TFT Touch Screen",
+      "Display: 15.6\" TFT Touch Screen",
       "NIV ventilator: Adult, Pediatric, Neonate",
-      "Penggerak: electronic control ventilator, Turbine",
+      "Drive: electronic control ventilator, Turbine",
       "Mode: CPAP, S/T, S, T, PCV, AVAPS, PPV",
-      "Fungsi: Standby, screen-lock, Calibrate, Nebulizer, O2 suction",
+      "Functions: Standby, screen-lock, Calibrate, Nebulizer, O2 suction",
       "Tidal Volume: 50–2500 mL",
     ],
     accent: "mint",
@@ -177,14 +177,14 @@ const PRODUCTS = [
     category: "ventilator",
     image: "assets/Transport Ventilator Crius V4.png",
     short:
-      "Transport ventilator ringkas dengan turbin ultra-senyap dan baterai lithium internal.",
+      "Compact transport ventilator with ultra-quiet turbine and internal lithium battery.",
     description:
-      "Crius V4 adalah transport ventilator dengan turbin terintegrasi yang ultra-senyap, mendukung mode IV dan NIV. Dilengkapi baterai lithium internal, V4 ideal untuk transportasi pasien yang membutuhkan dukungan ventilasi berkelanjutan.",
+      "Crius V4 is a transport ventilator with an integrated ultra-quiet turbine, supporting IV and NIV modes. Equipped with an internal lithium battery, the V4 is ideal for transporting patients who require continuous ventilation support.",
     specs: [
-      "Layar: 8.4\" TFT Touchscreen",
-      "Turbin ultra-senyap terintegrasi",
-      "Mode: IV mode dan NIV mode",
-      "Baterai lithium internal (built-in)",
+      "Display: 8.4\" TFT Touchscreen",
+      "Integrated ultra-quiet turbine",
+      "Mode: IV mode and NIV mode",
+      "Internal lithium battery (built-in)",
     ],
     accent: "navy",
   },
@@ -194,16 +194,16 @@ const PRODUCTS = [
     category: "ventilator",
     image: "assets/Neotanal Ventilator Crius V5.png",
     short:
-      "Neonatal NIV ventilator layar sentuh 12.1\" dengan kontrol elektronik penuh.",
+      "Neonatal NIV ventilator with 12.1\" touch screen and full electronic control.",
     description:
-      "Crius V5 dirancang khusus untuk ventilasi non-invasif neonatal dengan kontrol elektronik penuh. Layar sentuh 12.1\" dan kontrol pneumatik-elektrik mendukung berbagai mode ventilasi yang lembut dan aman untuk pasien neonatal.",
+      "Crius V5 is designed specifically for non-invasive neonatal ventilation with full electronic control. The 12.1\" touch screen and pneumatic-electric controls support various gentle and safe ventilation modes for neonatal patients.",
     specs: [
-      "Layar: 12.1\" Touchscreen NIV Neonatal",
-      "Kontrol elektronik penuh",
-      "Tipe ventilasi: Pneumatic electric control",
+      "Display: 12.1\" Touchscreen NIV Neonatal",
+      "Full electronic control",
+      "Ventilation type: Pneumatic electric control",
       "Gas pipeline: Air, O2 (inlet 280–600 kPa)",
       "Mode: NCPAP, NIPPV, SNIPPV, HFNC",
-      "Fungsi: Manual breath, Flush O2, IOC, Auto FiO2, Standby, Screen-lock, Inspiratory/Expiratory hold, Sigh, Compliance, Calibrate",
+      "Functions: Manual breath, Flush O2, IOC, Auto FiO2, Standby, Screen-lock, Inspiratory/Expiratory hold, Sigh, Compliance, Calibrate",
     ],
     accent: "mint",
   },
@@ -213,16 +213,16 @@ const PRODUCTS = [
     category: "ventilator",
     image: "assets/ICU Ventilator Crius V6.png",
     short:
-      "ICU ventilator turbin layar sentuh 15.6\" dengan ventilasi invasif & non-invasif.",
+      "Turbine-based ICU ventilator with 15.6\" touch screen supporting invasive & non-invasive ventilation.",
     description:
-      "Crius V6 adalah ICU ventilator berbasis turbin yang mendukung ventilasi invasif maupun non-invasif. Layar sentuh 15.6\" yang dapat diputar dengan sudut yang dapat disesuaikan memberikan kenyamanan operasional di ruang perawatan intensif.",
+      "Crius V6 is a turbine-based ICU ventilator supporting both invasive and non-invasive ventilation. The rotatable 15.6\" touch screen with adjustable angles provides operational comfort in intensive care settings.",
     specs: [
-      "Layar: 15.6\" touch screen, dapat diputar",
-      "Ventilasi invasif & non-invasif",
-      "Penggerak: turbine driven",
+      "Display: 15.6\" touch screen, rotatable",
+      "Invasive & non-invasive ventilation",
+      "Drive: turbine driven",
       "Mode: Spn-CPAP, PC-CMV, PC-ACV, PC-SIMV, PC-Dual PAP, PC-AMV, PC-APRV, PC-MMV, VC-CMV, VC-ACV, VC-SIMV",
       "Electronic, Fresh gas O2/air Flow, mixed gas (Air & O2)",
-      "Hingga 5 waveform yang dapat dikonfigurasi",
+      "Up to 5 configurable waveforms",
     ],
     accent: "navy",
   },
@@ -232,17 +232,17 @@ const PRODUCTS = [
     category: "ventilator",
     images: ["assets/Crius7.png", "assets/ICU Neotanal High Frequency Ventilator Crius V7.png"],
     short:
-      "Neonatal high frequency oscillating ventilator dengan deteksi FiO2 presisi.",
+      "Neonatal high frequency oscillating ventilator with precision FiO2 detection.",
     description:
-      "Crius V7 adalah sistem neonatal HFOV (High-Frequency Oscillating Ventilator) tingkat lanjut. Dilengkapi mixer udara-oksigen internal untuk konsentrasi oksigen yang stabil dan sensor respirasi abdominal eksternal untuk memantau status pernapasan bayi secara real-time.",
+      "Crius V7 is an advanced neonatal HFOV (High-Frequency Oscillating Ventilator) system. Equipped with an internal air-oxygen mixer for stable oxygen concentration and an external abdominal respiratory sensor for real-time monitoring of the infant's breathing status.",
     specs: [
-      "Layar: 15.6\" Touch screen Neonatal HFOV",
+      "Display: 15.6\" Touch screen Neonatal HFOV",
       "High-Frequency Oscillating Ventilator",
-      "Frekuensi HF: 2–20 Hz",
+      "HF Frequency: 2–20 Hz",
       "Mode: NCPAP, Duo Vent, NIPPV, SNIPPV, HFNC",
-      "Waveform tekanan real-time + deteksi FiO2 presisi",
-      "Mixer udara-oksigen internal",
-      "Sensor respirasi abdominal eksternal",
+      "Real-time pressure waveform + precision FiO2 detection",
+      "Internal air-oxygen mixer",
+      "External abdominal respiratory sensor",
     ],
     accent: "mint",
   },
@@ -254,14 +254,14 @@ const PRODUCTS = [
     category: "anesthesia",
     image: "assets/Atlas N7.png",
     short:
-      "Anesthesia machine layar sentuh TFT 15.6\" dengan dual screen & kontrol elektronik penuh.",
+      "Anesthesia machine with 15.6\" TFT touch screen, dual screen & full electronic control.",
     description:
-      "Atlas N7 adalah anesthesia machine premium dengan layar sentuh TFT 15.6\" dan desain dual screen unik berlengan penyangga yang dapat diputar. Sistem pernapasan berbahan metalik serta mixer gas dan flow meter elektronik memberikan kontrol dan deteksi yang presisi.",
+      "Atlas N7 is a premium anesthesia machine with a 15.6\" TFT touch screen and a unique dual screen design with a rotatable support arm. The metallic breathing system along with electronic gas mixer and flow meter provide precise control and detection.",
     specs: [
-      "Layar: 15.6\" TFT Touch Screen, dual screen",
-      "Lengan penyangga display dapat diputar",
+      "Display: 15.6\" TFT Touch Screen, dual screen",
+      "Rotatable display support arm",
       "Electronic gas mixer & flow meter",
-      "Sistem pernapasan berbahan metalik",
+      "Metallic breathing system",
       "Tidal volume: 5–1500 ml",
       "Mode: V-CMV, P-CMV, PSV, SIMV-VC, SIMV-PC, PRVC, Standby, Manual/Spont",
       "Spirometry loop (P-V, P-F, F-V, reference loop)",
@@ -276,14 +276,14 @@ const PRODUCTS = [
     category: "anesthesia",
     image: "assets/Atlas N4.png",
     short:
-      "Modular anesthesia machine layar sentuh 12.1\" dengan modul CO2, AG, BIS, NMT, IBP.",
+      "Modular anesthesia machine with 12.1\" touch screen supporting CO2, AG, BIS, NMT, IBP modules.",
     description:
-      "Atlas N5 adalah anesthesia machine bertipe modular dengan layar sentuh TFT 12.1\". Mendukung modul plug-in CO2, AG, BIS, NMT, dan IBP untuk fleksibilitas pemantauan yang luas selama prosedur anestesi.",
+      "Atlas N5 is a modular anesthesia machine with a 12.1\" TFT touch screen. Supports plug-in CO2, AG, BIS, NMT, and IBP modules for extensive monitoring flexibility during anesthesia procedures.",
     specs: [
-      "Layar: 12.1\" TFT Touch Screen",
-      "Modular: dukung CO2, AG, BIS, NMT, IBP plug-in module",
-      "Kontrol aliran mekanik, tampilan digital",
-      "Desain sistem PPSU",
+      "Display: 12.1\" TFT Touch Screen",
+      "Modular: supports CO2, AG, BIS, NMT, IBP plug-in module",
+      "Mechanical flow control, digital display",
+      "PPSU system design",
       "Tidal volume: 10–1500 ml",
       "Mode: VCV, PCV, PSV, SIMV, PRVC, HLM, Manual",
       "I:E 4:1–1:10; PEEP: 0–30 cmH2O",
@@ -296,14 +296,14 @@ const PRODUCTS = [
     category: "anesthesia",
     image: "assets/Atlas N3.png",
     short:
-      "Anesthesia machine layar TFT LCD 8\" dengan workbench stainless steel.",
+      "Anesthesia machine with 8\" TFT LCD screen and stainless steel workbench.",
     description:
-      "Atlas N3 menghadirkan anesthesia machine yang kokoh dengan workbench berbahan stainless steel yang luas. Kontrol aliran mekanik dengan tampilan digital dan sistem pernapasan PPSU memberikan keandalan dalam berbagai prosedur anestesi.",
+      "Atlas N3 delivers a robust anesthesia machine with a spacious stainless steel workbench. Mechanical flow control with digital display and PPSU breathing system provide reliability across various anesthesia procedures.",
     specs: [
-      "Layar: 8\" TFT LCD screen",
-      "Workbench besar, material stainless steel",
-      "Kontrol aliran mekanik, tampilan digital",
-      "Sistem pernapasan PPSU",
+      "Display: 8\" TFT LCD screen",
+      "Large workbench, stainless steel material",
+      "Mechanical flow control, digital display",
+      "PPSU breathing system",
       "Tidal volume: 20–1500 ml",
       "Mode: VCV, PCV, PSV, SIMV, PRVC, HLM, Manual",
       "I:E 4:1–1:10; PEEP: 0–30 cmH2O",
@@ -316,15 +316,15 @@ const PRODUCTS = [
     category: "anesthesia",
     image: "assets/Atlas N4.png",
     short:
-      "Atlas N3 varian dua sumber gas dengan workbench stainless steel.",
+      "Atlas N3 variant with two gas sources and stainless steel workbench.",
     description:
-      "Atlas N3 (2 Gas Source) adalah varian Atlas N3 yang mendukung dua sumber gas. Dengan layar TFT LCD 8\", workbench stainless steel, kontrol aliran mekanik, dan sistem pernapasan PPSU, varian ini memberikan keandalan untuk berbagai prosedur anestesi.",
+      "Atlas N3 (2 Gas Source) is an Atlas N3 variant supporting two gas sources. With an 8\" TFT LCD screen, stainless steel workbench, mechanical flow control, and PPSU breathing system, this variant provides reliability for various anesthesia procedures.",
     specs: [
-      "Layar: 8\" TFT LCD screen",
-      "Konfigurasi: 2 gas source",
-      "Workbench besar, material stainless steel",
-      "Kontrol aliran mekanik, tampilan digital",
-      "Sistem pernapasan PPSU",
+      "Display: 8\" TFT LCD screen",
+      "Configuration: 2 gas source",
+      "Large workbench, stainless steel material",
+      "Mechanical flow control, digital display",
+      "PPSU breathing system",
       "Tidal volume: 20–1500 ml",
       "Mode: VCV, PCV, PSV, SIMV, PRVC, HLM, Manual",
       "I:E 4:1–1:10; PEEP: 0–30 cmH2O",
@@ -340,13 +340,13 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/EGCSE-301.png",
     short:
-      "Resting ECG 3-channel dengan layar sentuh 5\" dan printer termal bawaan.",
+      "3-channel resting ECG with 5\" touch screen and built-in thermal printer.",
     description:
-      "Resting ECG SE-301 adalah elektrokardiograf 3-channel yang ringkas dan mudah digunakan. Dilengkapi layar sentuh 5\", operasi satu tombol, dan printer termal bawaan untuk pencetakan hasil yang cepat.",
+      "Resting ECG SE-301 is a compact and easy-to-use 3-channel electrocardiograph. Equipped with a 5\" touch screen, one-button operation, and built-in thermal printer for fast result printing.",
     specs: [
       "Brand: EDAN",
       "3-channel ECG",
-      "Layar: 5\" Touch Screen",
+      "Display: 5\" Touch Screen",
       "One-button Operation",
       "Built-in thermal printer (Roll Paper)",
     ],
@@ -359,14 +359,14 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/EGCSE-1200.png",
     short:
-      "Resting ECG 12-channel dengan layar sentuh lipat 8.4\" dan interpretasi Glasgow/SEMIP.",
+      "12-channel resting ECG with foldable 8.4\" touch screen and Glasgow/SEMIP interpretation.",
     description:
-      "Resting ECG SE-1200 Express adalah elektrokardiograf 12-channel dengan layar sentuh LCD 8.4\" yang dapat dilipat. Mendukung interpretasi Glasgow / SEMIP untuk analisis kardiak yang andal.",
+      "Resting ECG SE-1200 Express is a 12-channel electrocardiograph with a foldable 8.4\" LCD touch screen. Supports Glasgow / SEMIP interpretation for reliable cardiac analysis.",
     specs: [
       "Brand: EDAN",
       "12-channel ECG",
-      "Layar: 8.4\" LCD Touch Screen (lipat)",
-      "Interpretasi Glasgow / SEMIP",
+      "Display: 8.4\" LCD Touch Screen (foldable)",
+      "Glasgow / SEMIP Interpretation",
     ],
     accent: "mint",
   },
@@ -377,16 +377,16 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/EGCRESTING.png",
     short:
-      "Intelligent tabletop ECG 12-channel dengan layar sentuh lipat 10.4\" dan DICOM.",
+      "Intelligent 12-channel tabletop ECG with foldable 10.4\" touch screen and DICOM.",
     description:
-      "Resting ECG SE-1201 Pro adalah ECG tabletop cerdas dengan layar sentuh LCD 10.4\" yang dapat dilipat. Mendukung pemindaian jantung profesional 12-channel dengan kalkulasi 18-channel, interpretasi Glasgow/SEMIP, dan konektivitas DICOM.",
+      "Resting ECG SE-1201 Pro is an intelligent tabletop ECG with a foldable 10.4\" LCD touch screen. Supports professional 12-channel cardiac scanning with 18-channel calculation, Glasgow/SEMIP interpretation, and DICOM connectivity.",
     specs: [
       "Brand: EDAN",
       "Intelligent Tabletop ECG",
       "Professional cardiac scanning 12-channel ECG",
       "Calculated 18-Channel ECG",
-      "Layar: 10.4\" LCD Touch Screen (lipat)",
-      "Interpretasi Glasgow / SEMIP, DICOM",
+      "Display: 10.4\" LCD Touch Screen (foldable)",
+      "Glasgow / SEMIP Interpretation, DICOM",
     ],
     accent: "navy",
   },
@@ -397,14 +397,14 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/EGCISE-1201pad.png",
     short:
-      "PAD ECG portabel 12/18-channel dengan layar sentuh 10.1\", WiFi/eSIM, HIS & DICOM.",
+      "Portable 12/18-channel PAD ECG with 10.1\" touch screen, WiFi/eSIM, HIS & DICOM.",
     description:
-      "PAD ECG iSE-1201 Pro adalah elektrokardiograf portabel berbasis tablet dengan layar sentuh penuh 10.1\". Mendukung 12/18-channel, konektivitas WiFi/eSIM, integrasi HIS, dan DICOM untuk mobilitas dan konektivitas maksimal.",
+      "PAD ECG iSE-1201 Pro is a tablet-based portable electrocardiograph with a 10.1\" full touch screen. Supports 12/18-channel, WiFi/eSIM connectivity, HIS integration, and DICOM for maximum mobility and connectivity.",
     specs: [
       "Brand: EDAN",
       "12/18-channel",
-      "Layar: 10.1\" LCD full touch screen",
-      "Portable, Build-in WiFi/eSIM",
+      "Display: 10.1\" LCD full touch screen",
+      "Portable, Built-in WiFi/eSIM",
       "HIS, DICOM",
     ],
     accent: "mint",
@@ -416,15 +416,15 @@ const PRODUCTS = [
     brand: "NMI",
     image: "assets/Stress-Test ECG SE-1515N.png",
     short:
-      "Sistem stress-test ECG dengan DP12 sampling box dan dukungan treadmill.",
+      "Stress-test ECG system with DP12 sampling box and treadmill support.",
     description:
-      "Stress-Test ECG SE-1515N adalah sistem uji latih jantung berbasis software dengan DP12 wired sampling box. Mendukung pengujian ECG 9/12-lead dengan kabel ECG 12-lead, untuk pemeriksaan stress test yang komprehensif (treadmill runner terpisah).",
+      "Stress-Test ECG SE-1515N is a software-based cardiac stress test system with a DP12 wired sampling box. Supports 9/12-lead ECG testing with 12-lead ECG cable for comprehensive stress test examination (treadmill runner sold separately).",
     specs: [
       "Brand: NMI",
       "SE-1515N (software) + DP12 Sampling Box",
       "Wired Sampling Box, 12-lead",
-      "Dukungan ECG test 9/12-lead",
-      "Termasuk: 12-lead ECG Cable",
+      "ECG test support 9/12-lead",
+      "Includes: 12-lead ECG Cable",
       "Treadmill Runner (excluded)",
     ],
     accent: "navy",
@@ -436,13 +436,13 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/EGCHolter.png",
     short:
-      "Sistem Holter ECG dengan recorder kit dan Holter Workstation analisis.",
+      "Holter ECG system with recorder kit and analysis Workstation.",
     description:
-      "Holter System SE-2003A adalah sistem perekam Holter ECG lengkap dengan kabel 7-elektroda dan software analisis berbasis PC Workstation. Mendukung beberapa unit recorder untuk pemantauan ECG ambulatori yang efisien.",
+      "Holter System SE-2003A is a complete Holter ECG recording system with 7-electrode cable and PC Workstation-based analysis software. Supports multiple recorder units for efficient ambulatory ECG monitoring.",
     specs: [
       "Brand: EDAN",
       "SE-2003A Holter Recorder Kit (IEC)",
-      "Kabel ECG 7-elektroda",
+      "7-electrode ECG cable",
       "5 Holter Recorder + Holter Workstation",
       "Holter Analysis Software (PC Workstation)",
     ],
@@ -455,14 +455,14 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/ABP Monitor SA-10.png",
     short:
-      "Ambulatory blood pressure monitor ultra-ringan tahan air & debu (IP22).",
+      "Ultra-lightweight ambulatory blood pressure monitor with water & dust resistance (IP22).",
     description:
-      "ABP Monitor SA-10 adalah Ambulatory Blood Pressure Monitor dengan desain ultra-ringan dan tingkat ketahanan air & debu IP22. Cocok untuk pemantauan tekanan darah ambulatori 24 jam yang nyaman bagi pasien.",
+      "ABP Monitor SA-10 is an Ambulatory Blood Pressure Monitor with an ultra-lightweight design and IP22 water & dust resistance rating. Suitable for comfortable 24-hour ambulatory blood pressure monitoring.",
     specs: [
       "Brand: EDAN",
       "SA-10 Ambulatory Blood Pressure Monitor",
-      "Desain ultra-ringan",
-      "Ketahanan IP22 (water-proof & dust-proof)",
+      "Ultra-lightweight design",
+      "IP22 protection (water-proof & dust-proof)",
     ],
     accent: "navy",
   },
@@ -473,9 +473,9 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Holter & ABP 2-in-1 Monitor SA-20.png",
     short:
-      "Sistem 2-in-1 yang menggabungkan Holter ECG dan ABP dalam satu perangkat.",
+      "2-in-1 system combining Holter ECG and ABP in a single device.",
     description:
-      "SA-20 adalah sistem 2-in-1 yang menggabungkan Holter ECG dan Ambulatory Blood Pressure (ABP) dalam satu perangkat, memudahkan pemantauan jantung dan tekanan darah ambulatori secara bersamaan.",
+      "SA-20 is a 2-in-1 system combining Holter ECG and Ambulatory Blood Pressure (ABP) in a single device, enabling simultaneous ambulatory cardiac and blood pressure monitoring.",
     specs: [
       "Brand: EDAN",
       "SA-20 Holter ECG and ABP System",
@@ -490,16 +490,16 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Patient Monitor X12.png",
     short:
-      "Compact patient monitor dengan layar TFT 12.1\" dan hingga 13 waveform.",
+      "Compact patient monitor with 12.1\" TFT display and up to 13 waveforms.",
     description:
-      "Patient Monitor X12 adalah monitor pasien kompak dengan layar TFT warna 12.1\". Mendukung ECG, RESP, NIBP, SpO2, 2-TEMP, dan PR; pengukuran SpO2 dan NIBP pada limb yang sama, dengan filter debu ganda untuk pembacaan NIBP yang akurat.",
+      "Patient Monitor X12 is a compact patient monitor with a 12.1\" color TFT display. Supports ECG, RESP, NIBP, SpO2, 2-TEMP, and PR; SpO2 and NIBP measurement on the same limb, with dual dust filters for accurate NIBP readings.",
     specs: [
       "Brand: EDAN",
       "ECG: 3/5-lead, RESP, NIBP, EDAN SpO2, 2-TEMP, PR",
-      "Layar: 12.1\" Color TFT (800×600)",
-      "Hingga 13 waveform",
-      "SpO2 & NIBP pada limb yang sama, Perfusion Index 0–10",
-      "Dimensi: 306×309×151 mm, bobot < 3.5 kg",
+      "Display: 12.1\" Color TFT (800×600)",
+      "Up to 13 waveforms",
+      "SpO2 & NIBP on the same limb, Perfusion Index 0–10",
+      "Dimensions: 306×309×151 mm, weight < 3.5 kg",
       "Power: 100–240V~, 50/60Hz",
     ],
     accent: "navy",
@@ -511,16 +511,16 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Patient Monitor X10.png",
     short:
-      "Entry level compact patient monitor dengan layar TFT 10.1\".",
+      "Entry-level compact patient monitor with 10.1\" TFT display.",
     description:
-      "Patient Monitor X10 adalah monitor pasien kompak entry-level dengan layar TFT warna 10.1\". Mendukung ECG, RESP, NIBP, SpO2, 2-TEMP, dan PR; pengukuran SpO2 dan NIBP pada limb yang sama dengan filter debu ganda untuk pembacaan NIBP yang akurat.",
+      "Patient Monitor X10 is an entry-level compact patient monitor with a 10.1\" color TFT display. Supports ECG, RESP, NIBP, SpO2, 2-TEMP, and PR; SpO2 and NIBP measurement on the same limb with dual dust filters for accurate NIBP readings.",
     specs: [
       "Brand: EDAN",
       "ECG: 3/5-lead, RESP, NIBP, EDAN SpO2, 2-TEMP, PR",
-      "Layar: 10.1\" Color TFT (800×480)",
-      "Hingga 13 waveform",
-      "SpO2 & NIBP pada limb yang sama, Perfusion Index 0–10",
-      "Dimensi: 261×246×146 mm, bobot < 2.8 kg",
+      "Display: 10.1\" Color TFT (800×480)",
+      "Up to 13 waveforms",
+      "SpO2 & NIBP on the same limb, Perfusion Index 0–10",
+      "Dimensions: 261×246×146 mm, weight < 2.8 kg",
       "Power: 100–240V~, 50/60Hz",
     ],
     accent: "mint",
@@ -532,12 +532,12 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/VitalSign.png",
     short:
-      "Vital sign monitor 8\" full touch dengan NIBP, SpO2, dan Score System.",
+      "8\" full touch vital sign monitor with NIBP, SpO2, and Score System.",
     description:
-      "Vital Sign Monitor iM3 Basic menghadirkan pemantauan tanda vital esensial dengan layar sentuh penuh 8\". Mendukung mode kerja Monitoring, Spot, dan Round, dilengkapi NIBP, SpO2, Score System, dan baterai untuk operasional yang fleksibel.",
+      "Vital Sign Monitor iM3 Basic provides essential vital sign monitoring with an 8\" full touch screen. Supports Monitoring, Spot, and Round work modes, equipped with NIBP, SpO2, Score System, and battery for flexible operation.",
     specs: [
       "Brand: EDAN",
-      "Layar: 8\" Full Touch Screen (Monitoring, Spot, round work mode)",
+      "Display: 8\" Full Touch Screen (Monitoring, Spot, round work mode)",
       "Score System",
       "NIBP",
       "SpO2",
@@ -552,9 +552,9 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/VitalSign.png",
     short:
-      "Vital sign monitor dengan Wi-Fi, NIBP, SpO2, termometer telinga, dan printer.",
+      "Vital sign monitor with Wi-Fi, NIBP, SpO2, ear thermometer, and printer.",
     description:
-      "Vital Sign Monitor iM3 Advance menghadirkan pemantauan tanda vital yang lebih lengkap dengan konektivitas Wi-Fi dan printer terintegrasi. Dilengkapi NIBP, SpO2, dan termometer telinga untuk pengukuran yang komprehensif dan efisien.",
+      "Vital Sign Monitor iM3 Advance provides comprehensive vital sign monitoring with Wi-Fi connectivity and integrated printer. Equipped with NIBP, SpO2, and ear thermometer for thorough and efficient measurements.",
     specs: [
       "Brand: EDAN",
       "Main Unit",
@@ -574,9 +574,9 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Vital Sign Monitor iM3 Advance with Stand.png",
     short:
-      "iM3 Advance lengkap dengan rolling stand (opsi wall mount).",
+      "iM3 Advance complete with rolling stand (wall mount option).",
     description:
-      "Vital Sign Monitor iM3 Advance with Stand menghadirkan seluruh kemampuan iM3 Advance — Wi-Fi, NIBP, SpO2, termometer telinga, dan printer — dilengkapi rolling stand untuk mobilitas di seluruh ruang perawatan, dengan opsi wall mount.",
+      "Vital Sign Monitor iM3 Advance with Stand delivers all iM3 Advance capabilities — Wi-Fi, NIBP, SpO2, ear thermometer, and printer — equipped with a rolling stand for mobility throughout the care environment, with wall mount option.",
     specs: [
       "Brand: EDAN",
       "Main Unit",
@@ -597,15 +597,15 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Hand-held Pulse Oximeter H100B.png",
     short:
-      "Pulse oximeter genggam dengan layar LCD dan sensor SpO2 dewasa (opsi neonatal).",
+      "Hand-held pulse oximeter with LCD display and adult SpO2 sensor (neonatal option).",
     description:
-      "Hand-held Pulse Oximeter H100B adalah oksimeter genggam praktis dengan layar LCD. Tersedia dengan sensor SpO2 dewasa (opsi neonatal), dan opsi battery charger stand serta sensor Nellcor neonatal untuk kebutuhan klinis yang beragam.",
+      "Hand-held Pulse Oximeter H100B is a practical hand-held oximeter with LCD display. Available with adult SpO2 sensor (neonatal option), and optional battery charger stand and Nellcor neonatal sensor for diverse clinical needs.",
     specs: [
       "Brand: EDAN",
-      "Layar: LCD Screen",
-      "Sensor SpO2 Dewasa (opsi Neonatal)",
-      "Opsi: Battery Charger Stand",
-      "Opsi: Nellcor Neonatal SpO2 Sensor",
+      "Display: LCD Screen",
+      "Adult SpO2 Sensor (Neonatal option)",
+      "Option: Battery Charger Stand",
+      "Option: Nellcor Neonatal SpO2 Sensor",
     ],
     accent: "mint",
   },
@@ -618,14 +618,14 @@ const PRODUCTS = [
     brand: "EDAN",
     images: ["assets/Video Colposcope C6A Basic with Swing Arm Stand.png", "assets/Video Colposcope C6A Advance with PC Tray.png"],
     short:
-      "Video colposcope untuk diagnostik kesehatan wanita dengan software terintegrasi.",
+      "Video colposcope for women's health diagnostics with integrated software.",
     description:
-      "Video Colposcope C6A mendukung diagnostik ginekologi yang presisi dengan pencitraan berkualitas dan software terintegrasi. Tersedia konfigurasi Basic dengan Swing Arm Stand atau Advance dengan PC Tray Stand (PC/monitor terpisah).",
+      "Video Colposcope C6A supports precise gynecological diagnostics with quality imaging and integrated software. Available in Basic configuration with Swing Arm Stand or Advance with PC Tray Stand (PC/monitor sold separately).",
     specs: [
       "Brand: EDAN",
       "C6A Basic: Main Unit + Swing Arm Stand, software included (PC excluded)",
       "C6A Advance: Main Unit + PC Tray Stand, software included (PC/monitor excluded)",
-      "Pencitraan untuk diagnostik ginekologi",
+      "Imaging for gynecological diagnostics",
     ],
     accent: "navy",
   },
@@ -636,14 +636,14 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Pocket Doppler SD3.png",
     short:
-      "Fetal pocket Doppler 3MHz dengan probe tahan air yang dapat diganti.",
+      "3MHz fetal pocket Doppler with waterproof interchangeable probe.",
     description:
-      "Pocket Doppler SD3 adalah ultrasonic pocket Doppler portabel untuk pemantauan detak jantung janin. Dilengkapi probe 3MHz tahan air yang dapat diganti, dengan opsi probe vaskular untuk fleksibilitas penggunaan.",
+      "Pocket Doppler SD3 is a portable ultrasonic pocket Doppler for fetal heart rate monitoring. Equipped with a 3MHz waterproof interchangeable probe, with optional vascular probe for versatile use.",
     specs: [
       "Brand: EDAN",
       "Probe: 3MHz waterproof, interchangeable",
-      "Opsi probe vaskular",
-      "Desain pocket portabel",
+      "Optional vascular probe",
+      "Portable pocket design",
     ],
     accent: "mint",
   },
@@ -654,14 +654,14 @@ const PRODUCTS = [
     brand: "EDAN",
     image: "assets/Table Doppler SD6.png",
     short:
-      "Table Doppler dengan layar LCD 2.7\" dan probe nirkabel 3MHz (Bluetooth).",
+      "Table Doppler with 2.7\" LCD screen and wireless 3MHz probe (Bluetooth).",
     description:
-      "Table Doppler SD6 adalah fetal Doppler meja dengan layar LCD 2.7\" dan probe nirkabel 3MHz yang dapat diganti. Teknologi Bluetooth pada probe nirkabel memberikan keleluasaan dan kenyamanan saat pemeriksaan.",
+      "Table Doppler SD6 is a fetal table Doppler with a 2.7\" LCD screen and interchangeable 3MHz wireless probe. Bluetooth wireless probe technology provides freedom and comfort during examination.",
     specs: [
       "Brand: EDAN",
-      "Layar: 2.7\" LCD Screen",
+      "Display: 2.7\" LCD Screen",
       "Probe: 3MHz Wireless, interchangeable",
-      "Teknologi Bluetooth (wireless probe)",
+      "Bluetooth technology (wireless probe)",
     ],
     accent: "navy",
   },
@@ -672,15 +672,15 @@ const PRODUCTS = [
     brand: "EDAN/NMI",
     image: "assets/Fetal & Maternal Monitor F12.jpg",
     short:
-      "Twin fetal monitor layar sentuh 13.3\" dengan 2 probe FHR dan 1 probe Toco.",
+      "Twin fetal monitor with 13.3\" touch screen, 2 FHR probes and 1 Toco probe.",
     description:
-      "Fetal & Maternal Monitor F12 adalah monitor janin kembar (twin) dengan layar sentuh warna 13.3\". Dilengkapi 2 probe FHR dan 1 probe Toco pada platform terbaru, ideal untuk pemantauan kehamilan kembar.",
+      "Fetal & Maternal Monitor F12 is a twin fetal monitor with a 13.3\" color touch screen. Equipped with 2 FHR probes and 1 Toco probe on the latest platform, ideal for twin pregnancy monitoring.",
     specs: [
       "Brand: EDAN/NMI",
-      "F12 Twin Fetal Monitor (probe kabel)",
+      "F12 Twin Fetal Monitor (wired probes)",
       "2 FHR probe + 1 Toco probe",
-      "Layar: 13.3\" Color Touch Screen",
-      "Probe Rack, platform terbaru",
+      "Display: 13.3\" Color Touch Screen",
+      "Probe Rack, latest platform",
     ],
     accent: "mint",
   },
@@ -691,15 +691,15 @@ const PRODUCTS = [
     brand: "EDAN/NMI",
     image: "assets/Fetal & Maternal Monitor F15.png",
     short:
-      "Twin fetal monitor layar sentuh 15.6\" dengan 2 probe FHR dan 1 probe Toco.",
+      "Twin fetal monitor with 15.6\" touch screen, 2 FHR probes and 1 Toco probe.",
     description:
-      "Fetal & Maternal Monitor F15 adalah monitor janin kembar (twin) dengan layar sentuh warna 15.6\". Dilengkapi 2 probe FHR dan 1 probe Toco pada platform terbaru untuk pemantauan kehamilan kembar yang nyaman.",
+      "Fetal & Maternal Monitor F15 is a twin fetal monitor with a 15.6\" color touch screen. Equipped with 2 FHR probes and 1 Toco probe on the latest platform for comfortable twin pregnancy monitoring.",
     specs: [
       "Brand: EDAN/NMI",
-      "F15 Twin Fetal Monitor (probe kabel)",
+      "F15 Twin Fetal Monitor (wired probes)",
       "2 FHR probe + 1 Toco probe",
-      "Layar: 15.6\" Color Touch Screen",
-      "Probe Rack, platform terbaru",
+      "Display: 15.6\" Color Touch Screen",
+      "Probe Rack, latest platform",
     ],
     accent: "navy",
   },
@@ -710,16 +710,16 @@ const PRODUCTS = [
     brand: "EDAN/NMI",
     image: "assets/Fetal & Maternal Monitor F15 Air.png",
     short:
-      "Twin fetal & maternal monitor dengan probe FHR nirkabel tahan air + trolley.",
+      "Twin fetal & maternal monitor with waterproof wireless FHR probes + trolley.",
     description:
-      "Fetal & Maternal Monitor F15 Air adalah monitor janin dan maternal kembar dengan 2 probe FHR nirkabel tahan air dan probe Toco. Mendukung pemantauan maternal ECG, NIBP, dan SpO2 pada layar sentuh 15.6\", lengkap dengan trolley (MT-811).",
+      "Fetal & Maternal Monitor F15 Air is a twin fetal and maternal monitor with 2 waterproof wireless FHR probes and Toco probe. Supports maternal ECG, NIBP, and SpO2 monitoring on a 15.6\" touch screen, complete with trolley (MT-811).",
     specs: [
       "Brand: EDAN/NMI",
-      "F15 Air Twin Fetal Monitor (probe nirkabel)",
-      "2 FHR probe nirkabel tahan air + 1 Toco probe",
+      "F15 Air Twin Fetal Monitor (wireless probes)",
+      "2 waterproof wireless FHR probes + 1 Toco probe",
       "Maternal ECG, NIBP, SpO2",
-      "Layar: 15.6\" Color Touch Screen",
-      "Probe Rack, platform terbaru, Trolley (MT-811)",
+      "Display: 15.6\" Color Touch Screen",
+      "Probe Rack, latest platform, Trolley (MT-811)",
     ],
     accent: "mint",
   },
@@ -731,17 +731,17 @@ const PRODUCTS = [
     category: "hemodialysis-machine",
     image: "assets/Hemodialisa.png",
     short:
-      "Mesin hemodialisis dengan teknologi Ultrapure Dialysis & Online-HDF.",
+      "Hemodialysis machine with Ultrapure Dialysis & Online-HDF technology.",
     description:
-      "Arvendial Series Hemodialysis Machine dirancang untuk menghadirkan terapi dialisis berkualitas tinggi melalui teknologi Ultrapure Dialysis dan Online-HDF. Dengan sistem modular modern, antarmuka intuitif, dan otomatisasi cerdas, Arvendial menjadi pilihan ideal bagi rumah sakit dan pusat dialisis.",
+      "Arvendial Series Hemodialysis Machine is designed to deliver high-quality dialysis therapy through Ultrapure Dialysis and Online-HDF technology. With a modern modular system, intuitive interface, and intelligent automation, Arvendial is the ideal choice for hospitals and dialysis centers.",
     specs: [
       "Display: 15\" Touch Screen",
-      "Teknologi: Ultrapure Dialysis & Online-HDF",
-      "Blood Flow Rate: hingga 800 ml/min",
-      "Disinfeksi: Thermal & Chemical",
-      "Baterai cadangan: > 30 menit",
+      "Technology: Ultrapure Dialysis & Online-HDF",
+      "Blood Flow Rate: up to 800 ml/min",
+      "Disinfection: Thermal & Chemical",
+      "Backup battery: > 30 minutes",
       "Power: 230V / 50–60Hz",
-      "Dimensi: 1507 × 504 × 710 mm, bobot ~102 kg",
+      "Dimensions: 1507 × 504 × 710 mm, weight ~102 kg",
     ],
     accent: "mint",
   },
@@ -753,15 +753,15 @@ const PRODUCTS = [
     category: "medical-consumables",
     image: "assets/PRIME-S Central Venous Catheter (CVC 3 Lumen).png",
     short:
-      "CVC triple-lumen high-flow 7Fr dengan lapisan antimikroba dan guidewire nitinol.",
+      "Triple-lumen high-flow CVC 7Fr with antimicrobial coating and nitinol guidewire.",
     description:
-      "PRIME-S Central Venous Catheter adalah set kateter vena sentral triple-lumen high-flow untuk kateterisasi vena cava, memastikan posisi ujung kateter yang akurat. Ukuran 7 Fr panjang 20 cm dengan tiga lumen mendukung terapi simultan. Berlapis antimikroba untuk menekan risiko infeksi, dilengkapi guidewire Nitinol yang fleksibel dan tahan lama.",
+      "PRIME-S Central Venous Catheter is a triple-lumen high-flow central venous catheter set for vena cava catheterization, ensuring accurate catheter tip positioning. Size 7 Fr, length 20 cm with three lumens supporting simultaneous therapy. Antimicrobial coated to suppress infection risk, equipped with a flexible and durable Nitinol guidewire.",
     specs: [
-      "Konfigurasi: 3 Lumen, high-flow",
-      "Ukuran: 7 Fr, panjang 20 cm",
-      "Lapisan antimikroba",
-      "Guidewire: Nitinol (fleksibel & tahan lama)",
-      "Penempatan ujung kateter akurat (vena cava)",
+      "Configuration: 3 Lumen, high-flow",
+      "Size: 7 Fr, length 20 cm",
+      "Antimicrobial coating",
+      "Guidewire: Nitinol (flexible & durable)",
+      "Accurate catheter tip placement (vena cava)",
     ],
     accent: "navy",
   },
@@ -771,14 +771,14 @@ const PRODUCTS = [
     category: "medical-consumables",
     image: "assets/CDL Hemodialysis Catheter (Double Lumen 11.5Fr).png",
     short:
-      "Double lumen hemodialysis catheter 11.5Fr short-term dengan kode warna lumen.",
+      "Double lumen 11.5Fr short-term hemodialysis catheter with color-coded lumens.",
     description:
-      "CDL Hemodialysis Catheter adalah kateter hemodialisis double lumen 11.5 Fr (short-term). Lumen proksimal menyediakan aliran keluar 'arterial' dari pasien, sementara lumen distal memberikan aliran balik 'venous'. Adapter cokelat tua = lumen proksimal, adapter biru = lumen distal.",
+      "CDL Hemodialysis Catheter is a double lumen 11.5 Fr hemodialysis catheter (short-term). The proximal lumen provides arterial outflow from the patient, while the distal lumen provides venous return. Dark brown adapter = proximal lumen, blue adapter = distal lumen.",
     specs: [
-      "Konfigurasi: Double Lumen, 11.5 Fr",
-      "Penggunaan: Short-Term",
-      "Lumen proksimal: arterial outflow (adapter cokelat tua)",
-      "Lumen distal: venous return (adapter biru)",
+      "Configuration: Double Lumen, 11.5 Fr",
+      "Usage: Short-Term",
+      "Proximal lumen: arterial outflow (dark brown adapter)",
+      "Distal lumen: venous return (blue adapter)",
     ],
     accent: "mint",
   },
@@ -789,16 +789,16 @@ const PRODUCTS = [
     brand: "Sungwon",
     image: "assets/Crescendo Hydrophilic Guidewire.png",
     short:
-      "Guidewire hidrofilik Sungwon dengan core nitinol, anti-kink & anti-trombus.",
+      "Sungwon hydrophilic guidewire with nitinol core, anti-kink & anti-thrombus.",
     description:
-      "Crescendo Hydrophilic Guidewire dari Sungwon meningkatkan tracking kateter dengan lapisan lubricious dan permukaan halus. Core nitinol solid meningkatkan steerability pada anatomi berliku, dan rasio torsi 1:1 memastikan manipulasi presisi. Crescendo anti-kink dan anti-trombus, dengan teknologi stiff shaft untuk kekuatan saat penempatan dan pertukaran kateter.",
+      "Crescendo Hydrophilic Guidewire from Sungwon enhances catheter tracking with a lubricious coating and smooth surface. The solid nitinol core improves steerability in tortuous anatomy, and 1:1 torque ratio ensures precise manipulation. Crescendo is anti-kink and anti-thrombus, with stiff shaft technology for strength during catheter placement and exchange.",
     specs: [
       "Brand: Sungwon",
-      "Tipe: Hydrophilic Guidewire (lubricious coating)",
-      "Core: solid Nitinol, anti-kink & anti-trombus",
-      "Respons torsi 1:1, stiff shaft technology",
-      "Tersedia: 0.032\" × 180 cm (J-type)",
-      "Tersedia: 0.035\" × 180 cm (J-type)",
+      "Type: Hydrophilic Guidewire (lubricious coating)",
+      "Core: solid Nitinol, anti-kink & anti-thrombus",
+      "1:1 torque response, stiff shaft technology",
+      "Available: 0.032\" × 180 cm (J-type)",
+      "Available: 0.035\" × 180 cm (J-type)",
     ],
     accent: "navy",
   },
@@ -808,16 +808,16 @@ const PRODUCTS = [
     category: "medical-consumables",
     images: ["assets/Spinal Needle (Quincke Tip).jpg", "assets/Spinal Needle (Quincke Tip)2.jpg", "assets/Spinal Needle (Quincke Tip)3.jpg"],
     short:
-      "Jarum spinal Quincke dengan stylet logam presisi dan bevel tajam.",
+      "Quincke tip spinal needle with precision-ground metal stylet and sharp bevel.",
     description:
-      "Spinal Needle dengan desain ujung Quincke direkayasa untuk keamanan dan performa. Dilengkapi stylet logam yang dikerjakan presisi, hub standar, sayap plastik yang dapat dilepas, dan bevel tajam untuk gaya pungsi yang rendah, dengan kualitas pemrosesan tertinggi.",
+      "Spinal Needle with Quincke tip design is engineered for safety and performance. Equipped with a precision-ground metal stylet, standard hub, detachable plastic wings, and sharp bevel for low puncture force, with the highest quality processing.",
     specs: [
-      "Desain: Quincke tip, sharp bevel (low puncture force)",
+      "Design: Quincke tip, sharp bevel (low puncture force)",
       "Precision-ground metal stylet",
       "Standard hub, detachable plastic wings",
       "Hard plastic protective pipe",
-      "Tersedia: 26G × 90mm",
-      "Tersedia: 27G × 90mm",
+      "Available: 26G × 90mm",
+      "Available: 27G × 90mm",
     ],
     accent: "mint",
   },
@@ -827,15 +827,15 @@ const PRODUCTS = [
     category: "medical-consumables",
     image: "assets/Accufuser 100ml.png",
     short:
-      "Pompa infus portabel otomatis 100ml dengan flow rate 2 ml/jam.",
+      "100ml automatic portable infusion pump with 2 ml/hour flow rate.",
     description:
-      "Accufuser adalah automatic portable infusion pump berkapasitas 100ml dengan flow rate 2 ml/jam. Solusi portabel untuk manajemen nyeri pasca-operasi, manajemen nyeri kanker, kemoterapi, thalassemia, hingga terapi antibiotik.",
+      "Accufuser is an automatic portable infusion pump with 100ml capacity and 2 ml/hour flow rate. A portable solution for post-operative pain management, cancer pain management, chemotherapy, thalassemia, and antibiotic therapy.",
     specs: [
-      "Tipe: Automatic Portable Infusion Pump",
-      "Kapasitas: 100 ml",
-      "Flow rate: 2 ml/jam",
-      "Aplikasi: manajemen nyeri pasca-operasi & kanker",
-      "Aplikasi: kemoterapi, thalassemia, terapi antibiotik",
+      "Type: Automatic Portable Infusion Pump",
+      "Capacity: 100 ml",
+      "Flow rate: 2 ml/hour",
+      "Application: post-operative & cancer pain management",
+      "Application: chemotherapy, thalassemia, antibiotic therapy",
     ],
     accent: "navy",
   },
@@ -859,9 +859,9 @@ const PRODUCTS = [
       "assets/SetIUD10.png",
     ],
     short:
-      "Set instrumen IUD steril 10 item dari stainless steel grade Jerman.",
+      "Sterile 10-item IUD instrument set made of German-grade stainless steel.",
     description:
-      "ARV-Set IUD adalah rangkaian instrumen ginekologi steril berisi 10 item, diproduksi melalui kolaborasi technology transfer dengan Rudolf Medical Germany menggunakan stainless steel grade Eropa/Jerman dengan passivation treatment untuk ketahanan korosi.",
+      "ARV-Set IUD is a sterile gynecological instrument set containing 10 items, manufactured through technology transfer collaboration with Rudolf Medical Germany using European/German-grade stainless steel with passivation treatment for corrosion resistance.",
     specs: [
       "Foreign Body Forceps Mathieu (6727-20)",
       "Dissecting Scissors Mayo, cvd. (1251-14)",
@@ -882,9 +882,9 @@ const PRODUCTS = [
     category: "surgical",
     image: "assets/Set SC (ARV-Set SC).png",
     short:
-      "Set instrumen bedah steril 30 item untuk intervensi minor hingga mayor.",
+      "Sterile 30-item surgical instrument set for minor to major interventions.",
     description:
-      "ARV-Set SC adalah rangkaian instrumen bedah steril berisi 30 item untuk mendukung prosedur bedah minor hingga mayor. Diproduksi dengan standar Rudolf Medical Germany menggunakan stainless steel grade Eropa/Jerman untuk presisi, daya tahan, dan performa jangka panjang.",
+      "ARV-Set SC is a sterile surgical instrument set containing 30 items to support minor to major surgical procedures. Manufactured to Rudolf Medical Germany standards using European/German-grade stainless steel for precision, durability, and long-term performance.",
     specs: [
       "Scissors sh/bl, str. Fig.2 (1002-14)",
       "Scissors Mayo bl/bl, str. TC (1252-14)",
@@ -896,7 +896,7 @@ const PRODUCTS = [
       "Needle Holder Mayo-Hegar, TC, str. (6050-20) ×2",
       "Scalpel Handle No.3 (4850-03) & No.4 (4850-04)",
       "Yankauer Suction Tube Standard (5260-27)",
-      "Wire Basket (340-070) — total 30 item",
+      "Wire Basket (340-070) — total 30 items",
     ],
     accent: "mint",
   },
@@ -908,15 +908,15 @@ const PRODUCTS = [
     category: "imaging",
     image: "assets/MRI Signa Architect 3.0T.png",
     short:
-      "MRI 3.0T dengan channel count tertinggi dan kualitas sinyal unggul.",
+      "3.0T MRI with the highest channel count and superior signal quality.",
     description:
-      "MRI Signa Architect 3.0T menghadirkan jumlah channel dan cakupan tertinggi di industrinya. Dengan mendekatkan elemen ke pasien, sistem ini meningkatkan kualitas sinyal, akselerasi paralel, serta rasio signal-to-noise sembari mengurangi artefak pencitraan.",
+      "MRI Signa Architect 3.0T delivers the highest channel count and coverage in the industry. By positioning elements closer to the patient, the system improves signal quality, parallel acceleration, and signal-to-noise ratio while reducing imaging artifacts.",
     specs: [
-      "Kekuatan medan: 3.0T",
-      "Channel count & cakupan tertinggi di industri",
-      "Peningkatan akselerasi paralel",
-      "Rasio signal-to-noise lebih tinggi",
-      "Desain sederhana & lebih tahan lama",
+      "Field strength: 3.0T",
+      "Highest channel count & coverage in the industry",
+      "Enhanced parallel acceleration",
+      "Higher signal-to-noise ratio",
+      "Simple & more durable design",
     ],
     accent: "navy",
   },
@@ -926,15 +926,15 @@ const PRODUCTS = [
     category: "imaging",
     image: "assets/Cathlab Philips Azurion 5 M20.png",
     short:
-      "Cathlab dengan platform standar untuk intervensi kardiak & vaskular.",
+      "Cathlab with standardized platform for cardiac & vascular interventions.",
     description:
-      "Cathlab Philips Azurion 5 M20 dibangun di atas platform hardware dan software standar tunggal yang dapat dikembangkan seiring kebutuhan. Memberikan kejelasan luar biasa untuk pembuluh kecil serta kualitas citra unggul untuk intervensi kardiak dan vaskular rutin.",
+      "Cathlab Philips Azurion 5 M20 is built on a single standardized hardware and software platform that can scale with your needs. Delivers exceptional clarity for small vessels and superior image quality for routine cardiac and vascular interventions.",
     specs: [
-      "Detektor: 12\" (ceiling) atau 20\" (floor/ceiling)",
-      "Kapabilitas proyeksi fleksibel untuk intervensi kardiak",
-      "Visualisasi seluruh coronary tree dengan panning minimal",
-      "Kejelasan luar biasa untuk pembuluh kecil",
-      "Platform terstandardisasi & dapat dikembangkan",
+      "Detector: 12\" (ceiling) or 20\" (floor/ceiling)",
+      "Flexible projection capabilities for cardiac interventions",
+      "Visualization of entire coronary tree with minimal panning",
+      "Exceptional clarity for small vessels",
+      "Standardized & scalable platform",
     ],
     accent: "mint",
   },
